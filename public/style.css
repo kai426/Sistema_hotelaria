@@ -1,0 +1,90 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url('img.png') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding: 30px 0 60px;
+    color: #1a3c40;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    border: 5px solid rgba(94, 64, 31, 0.5);
+    text-align: center;
+    backdrop-filter: blur(4px);
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    color: #00000080;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.form {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    border: 3px solid rgba(0, 0, 0, 0.5);
+}
+
+.form input,
+.form select {
+    padding: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    width: 240px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    transition: 0.3s;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #FFD166;
+    box-shadow: 0 0 8px #FFD166;
+}
+
+button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #FFD166, #FFA600);
+    color: #1a3c40;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #FFA600, #FFD166);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(255, 166, 0, 0.5);
+}
